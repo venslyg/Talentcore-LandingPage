@@ -4,51 +4,65 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Talentcore Holding | Premium Recruitment</title>
-    <link rel="stylesheet" href="landingPage.css" />
+    <link rel="icon" type="image/png" href="resources/logo.png" />
     <link
       href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap"
       rel="stylesheet"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="landingPage.css" />
   </head>
   <body>
+    <div class="loader-wrapper" id="loader">
+      <div class="spinner"></div>
+      <p>TALENTCORE</p>
+    </div>
     <div id="particles-js"></div>
 
     <nav class="navbar">
-      <div class="container">
+      <div class="container nav-container">
         <div class="nav-brand">
-          <img
-            src="resources/logo.png"
-            alt="Talentcore Logo"
-            class="nav-logo"
-          />
+          <img src="resources/logo.png" alt="Logo" class="nav-logo" />
           <span>TALENTCORE</span>
         </div>
+
+        <div class="menu-toggle" id="mobile-menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+
         <ul class="nav-links">
           <li><a href="#home">Home</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#services">Services</a></li>
+          <li><a href="#faq">FAQ</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
     </nav>
 
     <header id="home" class="hero">
-      <div class="container hero-container">
-        <div class="hero-logo-area">
+      <div class="container hero-grid">
+        <div class="hero-image-side">
           <img
             src="resources/Gemini_Generated_Image_myub3cmyub3cmyub.png"
-            alt="Talentcore Branding"
-            class="large-hero-logo"
+            alt="Branding"
+            class="main-hero-logo"
           />
         </div>
-        <div class="hero-content">
-          <h1 class="fade-in">
+        <div class="hero-text-side">
+          <h1>
             Revolutionizing <br /><span class="accent">Workforce</span>
             Solutions
           </h1>
+
           <p>
-            Talentcore is a newly established manpower service company dedicated
-            to bridging the gap between businesses and skilled professionals.
+            Talentcore is a manpower service company dedicated to bridging the
+            gap between businesses and skilled professionals.
           </p>
           <div class="hero-btns">
             <button onclick="scrollToSection('contact')" class="btn-primary">
@@ -64,23 +78,23 @@
 
     <section id="about" class="section">
       <div class="container">
-        <div class="glass-card main-about">
+        <div class="glass-card">
           <h2 class="section-title">Our Vision & Mission</h2>
-          <div class="grid">
-            <div class="info-block">
+          <div class="content-split">
+            <div class="info-item">
               <h3>Our Vision</h3>
               <p>
                 "To be a leading agency that creates impactful opportunities for
                 individuals and strengthens the workforce for sustainable
-                business growth".
+                business growth."
               </p>
             </div>
-            <div class="info-block">
+            <div class="info-item">
               <h3>Our Mission</h3>
               <p>
-                To connect exceptional talent with outstanding employers by
+                "To connect exceptional talent with outstanding employers by
                 delivering reliable, efficient, and personalized recruitment
-                solutions.
+                solutions."
               </p>
             </div>
           </div>
@@ -91,9 +105,9 @@
     <section id="services" class="section">
       <div class="container">
         <h2 class="section-title">Core Services</h2>
-        <div class="grid-3">
+        <div class="service-grid">
           <div class="service-card">
-            <div class="icon-box">01</div>
+            <span class="num">01</span>
             <h4>Temporary Staffing</h4>
             <p>
               Short-term workforce solutions for seasonal, project-based, or
@@ -101,7 +115,7 @@
             </p>
           </div>
           <div class="service-card">
-            <div class="icon-box">02</div>
+            <span class="num">02</span>
             <h4>Permanent Recruitment</h4>
             <p>
               Sourcing and placement of skilled professionals for long-term
@@ -109,7 +123,7 @@
             </p>
           </div>
           <div class="service-card">
-            <div class="icon-box">03</div>
+            <span class="num">03</span>
             <h4>Specialized Staffing</h4>
             <p>
               Industry-specific experts tailored for technical, IT, and niche
@@ -123,31 +137,94 @@
     <section id="contact" class="section">
       <div class="container">
         <div class="contact-card">
-          <div class="contact-header">
-            <h2>Get in Touch</h2>
-            <p>
-              Located at Hatch 14, Sir Born Jayathilaka Mawatha, Colombo, Sri
-              Lanka.
-            </p>
-          </div>
-          <form class="modern-form" onsubmit="event.preventDefault();">
-            <div class="form-row">
-              <input type="text" placeholder="Full Name" required />
-              <input type="email" placeholder="Email Address" required />
+          <h2 class="section-title">Contact Us</h2>
+          <div class="contact-layout">
+            <div class="contact-info">
+              Address
+              <p class="loc-text">
+                <i class="fas fa-map-marker-alt"></i> Hatch 14, Sir Born
+                Jayathilaka Mawatha, Colombo[cite: 11].
+              </p>
+
+              <div class="management-list">
+                <div class="mgr-item">
+                  <strong>Mr. SE Ashur</strong><br />
+                  <small>Company Director</small><br />
+                  <a href="tel:+94789685731">+94 789685731</a>
+                </div>
+                <!-- <div class="mgr-item">
+                  <strong>Mr. G V Benaya</strong><br />
+                  [cite_start]<small>Sales Development Manager</small> [cite:
+                  13]
+                </div> -->
+                <div class="mgr-item">
+                  <strong>Mr. HDR Arachchi</strong><br />
+                  <small>Financial & Operation Manager</small>
+                </div>
+              </div>
+
+              <div class="social-box">
+                <a href="https://wa.me/94789685731" target="_blank"
+                  ><i class="fab fa-whatsapp"></i
+                ></a>
+                <a
+                  href="https://www.linkedin.com/in/talentcore-holdings-57871a3a1/"
+                  target="_blank"
+                  ><i class="fab fa-linkedin-in"></i
+                ></a>
+                <a href="mailto:talentcore1@gmail.com"
+                  ><i class="far fa-envelope"></i
+                ></a>
+              </div>
             </div>
-            <textarea
-              placeholder="How can we help your business grow?"
-              rows="5"
-            ></textarea>
-            <button type="submit" class="btn-primary">Send Message</button>
-          </form>
+            <div class="map-box">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.548773723381!2d79.84366531535497!3d6.944391994982761!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae259205370f617%3A0x69f687440e53a55e!2sHatch!5e0!3m2!1sen!2slk!4v1650000000000!5m2!1sen!2slk"
+                width="100%"
+                height="250"
+                style="border: 0; border-radius: 15px"
+                allowfullscreen=""
+                loading="lazy"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container">
+        <h2 class="section-title">Common Questions</h2>
+        <div class="faq-accordion">
+          <div class="faq-item">
+            <button class="faq-btn">
+              What industries do you serve? <i class="fas fa-plus"></i>
+            </button>
+            <div class="faq-panel">
+              <p>
+                We serve a variety of sectors including IT, Hospitality,
+                Logistics, and Startups
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-btn">
+              What are your staffing options? <i class="fas fa-plus"></i>
+            </button>
+            <div class="faq-panel">
+              <p>
+                We provide temporary, contract-based, and permanent staffing
+                solutions
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
     <footer>
       <div class="container">
-        <p>&copy; 2026 Talentcore Holding (Pvt) Ltd. Founded 2025.</p>
+        <p>&copy;2025 Talentcore Holding (Pvt) Ltd.</p>
       </div>
     </footer>
 
